@@ -1,0 +1,24 @@
+PORTOFOLIO BAYU UMAR ABDUL SALEH
+
+1. Ekstrak ZIP. Buka index.html di Chrome atau Edge untuk melihat portofolio.
+2. Buka editor dengan menambahkan ?edit=1 setelah index.html di alamat
+   browser. Contoh: .../portfolio-bayu/index.html?edit=1
+   Pada situs yang sudah diunggah, gunakan https://domain-anda/?edit=1.
+3. Masukkan nomor WhatsApp dalam format internasional (08... menjadi 628...),
+   lalu klik Simpan nomor.
+4. Gunakan editor untuk menambah, mengedit, atau menghapus proyek. Isikan
+   nama, kategori, dan deskripsi. Pilih gambar dari komputer (JPG, PNG,
+   atau WebP, maks. 12 MB) dan masukkan URL proyek yang diawali https://
+   atau http:// jika tersedia. Gambar akan disertakan di dalam index.html.
+   Dua proyek awal memakai ilustrasi antarmuka. Ganti dengan tangkapan
+   layar dan tautan proyek Anda saat siap.
+5. Klik Unduh index.html siap unggah. Ganti index.html di folder ini dengan
+   hasil unduhan. Jika namanya index (1).html, ubah nama menjadi index.html.
+   Simpan portfolio.js di folder yang sama.
+6. Unggah isi folder ke root situs di hosting statis. Pastikan index.html
+   dan portfolio.js berada berdampingan pada root, lalu buka domain Anda.
+
+Editor bekerja di browser. Perubahan baru terlihat oleh pengunjung setelah
+index.html hasil ekspor diunggah. Mode editor tidak bisa mengubah file di
+server. Draf disimpan di browser jika tersedia. Unduh hasil sebelum
+menutup halaman jika browser tidak dapat menyimpan draf.
